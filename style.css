@@ -196,6 +196,36 @@ body {
     color: var(--accent);
 }
 
+.records-section {
+    margin: 24px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(108, 63, 215, 0.08), rgba(21, 163, 109, 0.08));
+    border-radius: 12px;
+    border: 1px solid rgba(108, 63, 215, 0.2);
+}
+
+.records-section h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.1rem;
+    color: var(--card-back);
+}
+
+.records-section p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.new-record-message {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, rgba(108, 63, 215, 0.15), rgba(21, 163, 109, 0.15));
+    border-radius: 8px;
+    font-weight: 600;
+    color: var(--card-back);
+    display: none;
+}
+
 @media (max-width: 600px) {
     .app {
         padding: 20px;
