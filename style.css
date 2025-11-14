@@ -59,6 +59,7 @@ body {
     filter: blur(0.3px);
     z-index: 0;
     animation: floatPattern 12s linear infinite;
+    pointer-events: none;
 }
 
 #welcome-screen::after {
@@ -67,6 +68,7 @@ body {
     inset: 0;
     background: radial-gradient(circle at top, rgba(255, 255, 255, 0.8), transparent 60%);
     z-index: 0;
+    pointer-events: none;
 }
 
 .welcome .eyebrow {
@@ -109,7 +111,7 @@ body {
 }
 
 .btn-primary {
-    background: var(--card-back);
+    background: rgba(108, 63, 215, 0.9);
     color: #fff;
     box-shadow: 0 12px 30px rgba(108, 63, 215, 0.45);
 }
