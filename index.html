@@ -9,9 +9,9 @@
 <body>
     <main class="app">
         <section id="welcome-screen" class="screen welcome active">
-            <p class="eyebrow">Bienvenido a</p>
-            <h1>Conexión Animal</h1>
-            <p>Descubre las 8 parejas y conecta con la fauna salvaje antes de que el pantano mágico se calme.</p>
+            <p class="eyebrow">Bienvenido al evento</p>
+            <h1>Memoria Animal</h1>
+            <p>Poné a prueba tu memoria y ayudá a encontrar las 8 parejas de animales del refugio.</p>
             <button id="start-btn" class="btn-primary">Comenzar</button>
         </section>
 
@@ -26,11 +26,14 @@
                     <span id="attempt-counter">0</span>
                 </div>
             </div>
+            <p class="instructions">
+                Encontrá todas las parejas en el menor tiempo posible. Tenés dos intentos visuales por turno.
+            </p>
             <div id="game-board" class="board"></div>
         </section>
 
         <section id="result-screen" class="screen">
-            <h2>¡Juego completado!</h2>
+            <h2>¡Qué buena memoria! Estas son tus estadísticas:</h2>
             <p id="final-time">Tiempo: 00:00</p>
             <p id="final-attempts">Intentos: 0</p>
             <div id="records-section" class="records-section">
@@ -39,7 +42,6 @@
                 <p id="best-attempts-record">Menor intentos: --</p>
                 <p id="new-record-message" class="new-record-message"></p>
             </div>
-            <p id="final-message">¡Increíble memoria!</p>
             <button id="restart-btn" class="btn-secondary">Volver al inicio</button>
         </section>
     </main>

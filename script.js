@@ -36,8 +36,14 @@ restartBtn.addEventListener("click", () => {
 });
 
 function showScreen(target) {
-    Object.values(screens).forEach((screen) => screen.classList.remove("active"));
-    screens[target].classList.add("active");
+    Object.values(screens).forEach((screen) => {
+        screen.classList.remove("active", "visible");
+    });
+    const nextScreen = screens[target];
+    nextScreen.classList.add("active");
+    requestAnimationFrame(() => {
+        nextScreen.classList.add("visible");
+    });
 }
 
 function startGame() {
@@ -250,4 +256,9 @@ function displayRecords(records) {
         newRecordMessage.style.display = "none";
     }
 }
+
+// Asegurar que la pantalla inicial aparezca con fade-in al cargar
+window.addEventListener("DOMContentLoaded", () => {
+    requestAnimationFrame(() => screens.welcome.classList.add("visible"));
+});
 
