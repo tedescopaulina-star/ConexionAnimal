@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memo Test Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <section id="welcome-screen" class="screen active">
+            <h1>Memo Test Animal</h1>
+            <p>Encuentra las 8 parejas de animales en el menor tiempo y con la menor cantidad de intentos posible.</p>
+            <button id="start-btn" class="btn-primary">Comenzar</button>
+        </section>
+
+        <section id="game-screen" class="screen">
+            <div class="hud">
+                <div class="hud-item">
+                    <span class="label">Tiempo</span>
+                    <span id="time-counter">00:00</span>
+                </div>
+                <div class="hud-item">
+                    <span class="label">Intentos</span>
+                    <span id="attempt-counter">0</span>
+                </div>
+            </div>
+            <div id="game-board" class="board"></div>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <h2>¡Juego completado!</h2>
+            <p id="final-time">Tiempo: 00:00</p>
+            <p id="final-attempts">Intentos: 0</p>
+            <p id="final-message">¡Increíble memoria!</p>
+            <button id="restart-btn" class="btn-secondary">Volver al inicio</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
